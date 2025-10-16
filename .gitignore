@@ -1,0 +1,9 @@
+# .gitignore
+node_modules/
+.env
+.env.*
+.DS_Store
+dist/
+coverage/
+.prisma/
+docker-data/
